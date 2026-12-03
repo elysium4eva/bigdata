@@ -39,18 +39,19 @@
     <p class="doc-sub">大数据分析［2026 国际商务］ · Big Data Analytics · 2026 秋季学期</p>
 
     <div class="hero-actions no-print">
-      <a class="btn btn-primary" href="files/L10-language-models-practice.pdf">下载课件（2026 版 · 100 页）</a>
+      <a class="btn btn-primary" href="files/L10-language-models-practice.pdf">下载课件（2026 版 · 156 页）</a>
       <a class="btn btn-ghost" href="files/L10-glossary.docx">术语表 Word</a>
       <a class="btn btn-ghost" href="files/L10-glossary.xlsx">术语表 Excel</a>
       <a class="btn btn-ghost" href="files/Glossary-L6-L10.docx">L6–L10 合并术语表</a>
       <a class="btn btn-ghost" href="code.html#lecture10">样本、程序与术语表</a>
+      <a class="btn btn-ghost" href="cs224n.html">Stanford CS224N 中文合订本</a>
     </div>
 
     <div class="grid grid-4" style="margin-top:22px">
-      <div class="card"><div class="k">篇幅 Format</div><div class="v"><strong>100</strong> 帧 · 16:9 详版</div></div>
+      <div class="card"><div class="k">篇幅 Format</div><div class="v"><strong>156</strong> 帧 · 16:9 详版</div></div>
       <div class="card"><div class="k">代码页 Code</div><div class="v"><strong>2</strong> 页（逐行英文注释）</div></div>
       <div class="card"><div class="k">样本页 Samples</div><div class="v"><strong>6</strong> 页样本与可视化</div></div>
-      <div class="card"><div class="k">术语 Glossary</div><div class="v"><strong>44</strong> 条（本讲新增）</div></div>
+      <div class="card"><div class="k">流程图 Pipelines</div><div class="v"><strong>9</strong> 张 · 47 个步骤帧</div></div>
     </div>
     <p class="note">本讲按 <b>Stanford CS224N</b>（Winter 2026）的结构重做，只讲本课程前九讲没有覆盖的部分：<b>一 地图与交接</b>（四段范式、六块拼图、与 L8/L9 的分工）→ <b>二 词向量的数学</b>（PMI/SPPMI、SGNS＝隐式矩阵分解、GloVe 比值推导）→ <b>三 预训练</b>（BERT/T5/GPT 的目标函数、scaling law 与 Chinchilla 配比）→ <b>四 后训练</b>（SFT、RLHF/PPO、DPO 闭式推导、GRPO）→ <b>五 适配与提示</b>（Adapter/Prefix/LoRA/IA³ 的对照）→ <b>六 智能体与 RAG</b>（DPR、重排、ReAct、记忆与工具）→ <b>七 评测与推理</b>（基准与污染、judge 偏差、CoT、测试时计算、投机解码、RoPE）→ <b>八 边界与前沿</b>（BPE 与多语言成本、可解释性、风险、多模态）→ <b>九 工具与结语</b>。每节前有标题页，代码页与样本页给出本讲实测数字，正文的「帧 N」引用与 98 帧版本一致。</p>
 
@@ -77,6 +78,26 @@
         <tr><td class="week">Part 7</td><td>工具、术语与结语：工具栈、<b>术语表两帧（81 条）</b>、结语</td></tr>
       </tbody>
     </table></div>
+
+    <h3>九张算法流程图（2026-12 新增）Algorithm Pipelines</h3>
+    <p class="note">本版新增 <b>9 张算法流程图</b>，每张占一页、随后按<b>流程图的每一个步骤</b>各配一页讲解，
+      共 <b>47 个步骤帧</b>；页面上的算例数字与流程图一致，可直接对照讲。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th style="width:22%">算法</th><th style="width:14%">页</th><th>步骤（帧）</th></tr></thead>
+      <tbody>
+        <tr><td class="week">N-gram</td><td>10–15</td><td>分词与首尾标记 → 滑动窗口 → 计数 → 条件概率与加法平滑 → 预测下一词</td></tr>
+        <tr><td class="week">HMM</td><td>17–21</td><td>三参数与两假设 → 初始化 → 递推 → 回溯（词性标注例）</td></tr>
+        <tr><td class="week">word2vec</td><td>30–35</td><td>选中心词 → 正负样本 → 点积 → 负采样损失 → 更新嵌入</td></tr>
+        <tr><td class="week">GloVe</td><td>39–44</td><td>1/d 共现 → 非零项 → 词对分数 → 加权最小二乘 → 导出向量</td></tr>
+        <tr><td class="week">RNN</td><td>46–50</td><td>h₀ 初始化 → 输入嵌入 → 共享参数与递推 → 预测与损失（BPTT）</td></tr>
+        <tr><td class="week">LSTM</td><td>52–56</td><td>拼接输入 → 四个门 → 细胞状态更新 → 输出隐藏状态</td></tr>
+        <tr><td class="week">Seq2Seq + Attention</td><td>63–69</td><td>编码状态 → 加性对齐 → 对齐权重 → 上下文向量 → 解码器 → 循环生成</td></tr>
+        <tr><td class="week">TF-IDF</td><td>105–111</td><td>词项计数 → TF → IDF → 权重 → 稀疏向量 → 余弦排序</td></tr>
+        <tr><td class="week">RAG</td><td>115–123</td><td>切分 → 向量化 → 索引 → 查询编码 → 检索 → Top-k → 生成 → 答案与引用</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">九张流程图由 <b>ChatGPT（OpenAI）</b>生成，仅用于课堂讲解算法流程；
+      每页页脚已标注图片来源。文字讲解、算例与讲者注为本讲补充。</p>
 
     <h3>代码示例（10 页，逐行英文注释）Code Walkthroughs</h3>
     <ul>
