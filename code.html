@@ -1234,79 +1234,34 @@
     <div class="table-wrap"><table>
       <thead><tr><th>帧</th><th>主题</th><th>程序</th><th>数据</th></tr></thead>
       <tbody>
-        <tr><td class="num">13</td><td>合成语料概览 Corpus overview</td><td><code>l10_01_preprocess.py</code></td><td><code>l10_reviews.csv</code> <code>l10_ngram_coverage.csv</code></td></tr>
-        <tr><td class="num">29</td><td>语言学六层配商务例子</td><td><code>l10_01_preprocess.py</code></td><td>—</td></tr>
-        <tr><td class="num">31</td><td>分词歧义会改变特征</td><td><code>l10_01_preprocess.py</code></td><td><code>l10_segmentation_demo.csv</code></td></tr>
-        <tr><td class="num">41</td><td>同一任务三种做法的成本与效果</td><td><code>l10_02_tfidf_baseline.py</code></td><td>—</td></tr>
-        <tr><td class="num">53</td><td>词袋与 TF-IDF 几乎打平</td><td><code>l10_02_tfidf_baseline.py</code></td><td><code>l10_baseline_scores.csv</code></td></tr>
-        <tr><td class="num">63</td><td>共现矩阵：计数也能得到向量</td><td><code>l10_04_cooccurrence.py</code></td><td><code>l10_cooccurrence.csv</code> <code>l10_svd_variance.csv</code></td></tr>
-        <tr><td class="num">66</td><td>计数派与预测派</td><td><code>l10_04_cooccurrence.py</code></td><td><code>l10_cooccurrence_similarity.csv</code></td></tr>
-        <tr><td class="num">67</td><td>词向量空间：相似词挨在一起</td><td><code>l10_03_word2vec.py</code></td><td><code>l10_w2v_vocab.csv</code> <code>l10_word_neighbours.csv</code></td></tr>
-        <tr><td class="num">69</td><td>类比评估：小语料上的成败</td><td><code>l10_03_word2vec.py</code></td><td><code>l10_analogies.csv</code></td></tr>
-        <tr><td class="num">76</td><td>情感分类：混淆矩阵与置信度</td><td><code>l10_05_sentiment.py</code></td><td><code>l10_sentiment_scores.csv</code> <code>l10_sentiment_errors.csv</code></td></tr>
-        <tr><td class="num">79</td><td>实体抽取的结果</td><td><code>l10_06_ner_rules.py</code></td><td><code>l10_ner_results.csv</code> <code>l10_bio_example.csv</code></td></tr>
-        <tr><td class="num">82</td><td>主题词与文档分布</td><td><code>l10_07_topics_zh.py</code></td><td><code>l10_topics_zh.csv</code> <code>l10_doc_topics_zh.csv</code></td></tr>
-        <tr><td class="num">91</td><td>LLM 标注的一致性曲线</td><td><code>l10_08_llm_agreement.py</code></td><td><code>l10_llm_agreement.csv</code> <code>l10_llm_pairwise_kappa.csv</code></td></tr>
-        <tr><td class="num">93</td><td>RAG 的检索分数与引用</td><td><code>l10_09_rag_citation.py</code></td><td><code>l10_rag_answers.csv</code></td></tr>
+        <tr><td class="num">23</td><td>共现矩阵与截断 SVD</td><td><code>l10_04_cooccurrence.py</code></td><td><code>l10_cooccurrence.csv</code> <code>l10_svd_variance.csv</code></td></tr>
+        <tr><td class="num">24</td><td>计数派 vs 预测派：两种向量</td><td><code>l10_04_cooccurrence.py</code></td><td><code>l10_cooccurrence_similarity.csv</code></td></tr>
+        <tr><td class="num">25</td><td>类比评估全军覆没</td><td><code>l10_03_word2vec.py</code></td><td><code>l10_analogies.csv</code></td></tr>
+        <tr><td class="num">63</td><td>RAG：检索 + 生成 + 引用</td><td><code>l10_09_rag_citation.py</code></td><td><code>l10_rag_answers.csv</code></td></tr>
+        <tr><td class="num">75</td><td>用 kappa 审计机器标注</td><td><code>l10_08_llm_agreement.py</code></td><td><code>l10_llm_agreement.csv</code></td></tr>
       </tbody>
     </table></div>
 
     <h4>Lecture 10 示例图片 Figures</h4>
       <figure style="margin:0 0 26px">
-        <a href="figures/lecture10/fig_text_uses.png"><img src="figures/lecture10/fig_text_uses.png" alt="合成语料概览 Corpus overview 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
-        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 13 帧 · 合成语料概览 Corpus overview · 程序 <a href="code/lecture10/l10_01_preprocess.py">l10_01_preprocess.py</a></figcaption>
+        <a href="figures/lecture10/fig_cooccurrence.png"><img src="figures/lecture10/fig_cooccurrence.png" alt="共现矩阵与截断 SVD 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 23 帧 · 共现矩阵与截断 SVD · 程序 <a href="code/lecture10/l10_04_cooccurrence.py">l10_04_cooccurrence.py</a></figcaption>
       </figure>
       <figure style="margin:0 0 26px">
-        <a href="figures/lecture10/fig_levels.png"><img src="figures/lecture10/fig_levels.png" alt="语言学六层配商务例子 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
-        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 29 帧 · 语言学六层配商务例子 · 程序 <a href="code/lecture10/l10_01_preprocess.py">l10_01_preprocess.py</a></figcaption>
+        <a href="figures/lecture10/fig_count_vs_prediction.png"><img src="figures/lecture10/fig_count_vs_prediction.png" alt="计数派 vs 预测派：两种向量 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 24 帧 · 计数派 vs 预测派：两种向量 · 程序 <a href="code/lecture10/l10_04_cooccurrence.py">l10_04_cooccurrence.py</a></figcaption>
       </figure>
       <figure style="margin:0 0 26px">
-        <a href="figures/lecture10/fig_ambiguity.png"><img src="figures/lecture10/fig_ambiguity.png" alt="分词歧义会改变特征 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
-        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 31 帧 · 分词歧义会改变特征 · 程序 <a href="code/lecture10/l10_01_preprocess.py">l10_01_preprocess.py</a></figcaption>
+        <a href="figures/lecture10/fig_analogy.png"><img src="figures/lecture10/fig_analogy.png" alt="类比评估全军覆没 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 25 帧 · 类比评估全军覆没 · 程序 <a href="code/lecture10/l10_03_word2vec.py">l10_03_word2vec.py</a></figcaption>
       </figure>
       <figure style="margin:0 0 26px">
-        <a href="figures/lecture10/fig_paradigms.png"><img src="figures/lecture10/fig_paradigms.png" alt="同一任务三种做法的成本与效果 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
-        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 41 帧 · 同一任务三种做法的成本与效果 · 程序 <a href="code/lecture10/l10_02_tfidf_baseline.py">l10_02_tfidf_baseline.py</a></figcaption>
+        <a href="figures/lecture10/fig_rag_pipeline.png"><img src="figures/lecture10/fig_rag_pipeline.png" alt="RAG：检索 + 生成 + 引用 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 63 帧 · RAG：检索 + 生成 + 引用 · 程序 <a href="code/lecture10/l10_09_rag_citation.py">l10_09_rag_citation.py</a></figcaption>
       </figure>
       <figure style="margin:0 0 26px">
-        <a href="figures/lecture10/fig_bow_tfidf.png"><img src="figures/lecture10/fig_bow_tfidf.png" alt="词袋与 TF-IDF 几乎打平 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
-        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 53 帧 · 词袋与 TF-IDF 几乎打平 · 程序 <a href="code/lecture10/l10_02_tfidf_baseline.py">l10_02_tfidf_baseline.py</a></figcaption>
-      </figure>
-      <figure style="margin:0 0 26px">
-        <a href="figures/lecture10/fig_cooccurrence.png"><img src="figures/lecture10/fig_cooccurrence.png" alt="共现矩阵：计数也能得到向量 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
-        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 63 帧 · 共现矩阵：计数也能得到向量 · 程序 <a href="code/lecture10/l10_04_cooccurrence.py">l10_04_cooccurrence.py</a></figcaption>
-      </figure>
-      <figure style="margin:0 0 26px">
-        <a href="figures/lecture10/fig_count_vs_prediction.png"><img src="figures/lecture10/fig_count_vs_prediction.png" alt="计数派与预测派 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
-        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 66 帧 · 计数派与预测派 · 程序 <a href="code/lecture10/l10_04_cooccurrence.py">l10_04_cooccurrence.py</a></figcaption>
-      </figure>
-      <figure style="margin:0 0 26px">
-        <a href="figures/lecture10/fig_word_vectors.png"><img src="figures/lecture10/fig_word_vectors.png" alt="词向量空间：相似词挨在一起 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
-        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 67 帧 · 词向量空间：相似词挨在一起 · 程序 <a href="code/lecture10/l10_03_word2vec.py">l10_03_word2vec.py</a></figcaption>
-      </figure>
-      <figure style="margin:0 0 26px">
-        <a href="figures/lecture10/fig_analogy.png"><img src="figures/lecture10/fig_analogy.png" alt="类比评估：小语料上的成败 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
-        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 69 帧 · 类比评估：小语料上的成败 · 程序 <a href="code/lecture10/l10_03_word2vec.py">l10_03_word2vec.py</a></figcaption>
-      </figure>
-      <figure style="margin:0 0 26px">
-        <a href="figures/lecture10/fig_sentiment.png"><img src="figures/lecture10/fig_sentiment.png" alt="情感分类：混淆矩阵与置信度 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
-        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 76 帧 · 情感分类：混淆矩阵与置信度 · 程序 <a href="code/lecture10/l10_05_sentiment.py">l10_05_sentiment.py</a></figcaption>
-      </figure>
-      <figure style="margin:0 0 26px">
-        <a href="figures/lecture10/fig_ner.png"><img src="figures/lecture10/fig_ner.png" alt="实体抽取的结果 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
-        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 79 帧 · 实体抽取的结果 · 程序 <a href="code/lecture10/l10_06_ner_rules.py">l10_06_ner_rules.py</a></figcaption>
-      </figure>
-      <figure style="margin:0 0 26px">
-        <a href="figures/lecture10/fig_topics_zh.png"><img src="figures/lecture10/fig_topics_zh.png" alt="主题词与文档分布 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
-        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 82 帧 · 主题词与文档分布 · 程序 <a href="code/lecture10/l10_07_topics_zh.py">l10_07_topics_zh.py</a></figcaption>
-      </figure>
-      <figure style="margin:0 0 26px">
-        <a href="figures/lecture10/fig_llm_agreement.png"><img src="figures/lecture10/fig_llm_agreement.png" alt="LLM 标注的一致性曲线 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
-        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 91 帧 · LLM 标注的一致性曲线 · 程序 <a href="code/lecture10/l10_08_llm_agreement.py">l10_08_llm_agreement.py</a></figcaption>
-      </figure>
-      <figure style="margin:0 0 26px">
-        <a href="figures/lecture10/fig_rag.png"><img src="figures/lecture10/fig_rag.png" alt="RAG 的检索分数与引用 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
-        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 93 帧 · RAG 的检索分数与引用 · 程序 <a href="code/lecture10/l10_09_rag_citation.py">l10_09_rag_citation.py</a></figcaption>
+        <a href="figures/lecture10/fig_llm_agreement.png"><img src="figures/lecture10/fig_llm_agreement.png" alt="用 kappa 审计机器标注 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 75 帧 · 用 kappa 审计机器标注 · 程序 <a href="code/lecture10/l10_08_llm_agreement.py">l10_08_llm_agreement.py</a></figcaption>
       </figure>
 
 
@@ -1887,7 +1842,7 @@ python run_all.py</code></pre>
       课程主页 <a href="https://elysium4eva.github.io/bigdata">elysium4eva.github.io/bigdata</a> ·
       GitHub <a href="https://github.com/elysium4eva">@elysium4eva</a> ·
       课件采用 LaTeX Beamer（深圳大学主题）制作 ·
-      最后更新 2026-11-26
+      最后更新 2026-12-03
     </div>
   </div>
 </footer>

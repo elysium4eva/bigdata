@@ -157,9 +157,10 @@
 <li>工具与数据：PyTorch、scikit-learn、Hugging Face；样本含合成形状图像、双月牙、延迟回忆序列与 7 张课堂流程图。</li>
 </ul><h4 id="s-TGVjdHVyZSAx">Lecture 10　Text Data and Natural Language Processing</h4>
 <ul>
-<li>目标：把非结构化文本转化为可分析数据；掌握情感、主题、实体抽取与 LLM 时代的文本方法。</li>
-<li>内容：文本作为数据的研究范式（宏观不确定性与风险、情绪分析、财报与研报文本）；NLP 发展（符号 → 统计 → 神经）；预处理（分词、停用词、词干/词形、n-gram）；文本表示（TF-IDF、词向量、上下文嵌入）；任务与评价（分类、情感、主题、NER、摘要、翻译、问答）；2026 更新：指令微调与少样本学习、LLM 标注的一致性核验、RAG 与引用溯源、提示词版本管理、领域词表与中文分词、文本数据隐私。</li>
-<li>工具与数据：jieba、spaCy、scikit-learn、Gensim、Hugging Face、LLM API；公开语料与新闻/财报文本。</li>
+<li>目标：理解语言模型的「表示—能力—控制—使用—信任」五层，能判断一个文本 AI 项目卡在哪一步。</li>
+<li>内容（按 Stanford CS224N 结构重做，九节）：地图与交接、词向量数学（PMI/SGNS/GloVe 等价）、预训练（scaling law 与 Chinchilla 配比）、后训练（SFT/RLHF/PPO/DPO/GRPO）、适配与提示（Adapter/Prefix/LoRA/IA³）、智能体与 RAG（DPR/重排/ReAct）、评测与推理（基准与 judge 偏差、CoT、测试时计算、投机解码、RoPE）、边界与前沿（BPE 与多语言成本、可解释、风险、多模态）、工具与结语。</li>
+<li>不重复的内容：反向传播、RNN/LSTM、Transformer 内部结构（L9 已讲）、词嵌入概念与 LoRA 数学（L8/L9 已讲）——开篇有逐条交接表。</li>
+<li>工具与数据：transformers、peft、trl、sentence-transformers、faiss、vLLM；配套 CS224N Winter 2026 讲义（13 份 PDF + 提取文本）与 5 个可复现程序。</li>
 </ul><h4 id="s-TGVjdHVyZSAx">Lecture 11　Introduction to ChatGPT and Large Language Models</h4>
 <ul>
 <li>目标：理解大语言模型的训练与对齐流程；能设计提示词与简单 RAG/Agent 应用；识别幻觉与合规风险。</li>
@@ -323,7 +324,7 @@
       课程主页 <a href="https://elysium4eva.github.io/bigdata">elysium4eva.github.io/bigdata</a> ·
       GitHub <a href="https://github.com/elysium4eva">@elysium4eva</a> ·
       课件采用 LaTeX Beamer（深圳大学主题）制作 ·
-      最后更新 2026-11-26
+      最后更新 2026-12-03
     </div>
   </div>
 </footer>
